@@ -33,7 +33,7 @@ Location is saved only for cats you catch while location is turned on, and never
 
 ## Where data is stored
 
-Backed-up data is stored with Supabase (database and file storage) in [ap-northeast-1]. Google handles the sign-in screen.
+Backed-up data is stored with Supabase (database and file storage) in Tokyo, Japan. Google handles the sign-in screen.
 
 ## Your choices and rights
 
